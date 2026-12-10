@@ -1,0 +1,12 @@
+# Dependencies & build outputs (must not be committed cross-platform)
+node_modules/
+dist/
+dist-ssr/
+
+# Local environment & editor files
+.env
+.env.local
+.env.*.local
+*.local
+.DS_Store
+Thumbs.db
