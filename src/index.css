@@ -1,0 +1,58 @@
+:root {
+  --bg-cinema: #0c0a09;
+  --bg-warm-cream: #fbf7f0;
+  --bg-card: #fffdf9;
+  --bg-card-tint: #f5ede1;
+  --ink-primary: #271e19;
+  --ink-secondary: #5c4b42;
+  --ink-muted: #8a776c;
+  --accent-rose: #c76b6e;
+  --accent-rose-deep: #a54e52;
+  --accent-amber: #e2a452;
+  --accent-sage: #5c8a72;
+  --border-soft: rgba(92, 75, 66, 0.16);
+  --shadow-soft: 0 24px 60px rgba(12, 10, 9, 0.35);
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Caveat', 'Segoe Script', cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-cinema);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

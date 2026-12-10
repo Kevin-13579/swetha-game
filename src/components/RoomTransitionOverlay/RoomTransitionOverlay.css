@@ -1,0 +1,122 @@
+.room-transition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: radial-gradient(circle at 50% 42%, #1d1613 0%, #070605 78%);
+  color: #fbf7f0;
+  text-align: center;
+  animation: blackFadeIn 0.65s ease-out forwards;
+}
+
+.room-transition-overlay__content {
+  width: min(640px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  animation: overviewRiseIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+.room-transition-overlay__badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-amber);
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 164, 82, 0.35);
+  background: rgba(226, 164, 82, 0.1);
+}
+
+.room-transition-overlay__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  font-weight: 600;
+  color: #fffaf2;
+  line-height: 1.15;
+}
+
+.room-transition-overlay__overview {
+  margin: 4px 0 8px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.16rem, 2vw, 1.45rem);
+  line-height: 1.65;
+  color: rgba(251, 247, 240, 0.86);
+}
+
+.room-transition-overlay__bar {
+  width: 180px;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+}
+
+.room-transition-overlay__bar-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-rose), var(--accent-amber));
+  transform-origin: left center;
+  animation-name: progressDrain;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.room-transition-overlay__next-btn {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fbf7f0;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.room-transition-overlay__next-btn:hover,
+.room-transition-overlay__next-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(226, 164, 82, 0.7);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+@keyframes blackFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overviewRiseIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes progressDrain {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

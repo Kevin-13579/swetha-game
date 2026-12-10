@@ -1,0 +1,64 @@
+.pre-credits-cue {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 45%, #1d1511 0%, #070504 75%);
+  color: #fffaf2;
+  text-align: center;
+  cursor: pointer;
+  animation: cueFadeCycle 3s ease-in-out forwards;
+}
+
+.pre-credits-cue__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 560px;
+}
+
+.pre-credits-cue__kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-amber);
+}
+
+.pre-credits-cue__headline {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #fffaf2;
+}
+
+.pre-credits-cue__sub {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(251, 247, 240, 0.72);
+}
+
+@keyframes cueFadeCycle {
+  0% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  20% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.01);
+  }
+}
