@@ -16,7 +16,7 @@ import './LandingPage.css';
  */
 export default function LandingPage({ onStartGame }) {
   const handleBackClick = () => {
-    window.location.assign(FALLBACK_REDIRECT_URL);
+    window.location.assign("https://swetha-memories.vercel.app/");
   };
 
   return (
